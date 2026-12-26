@@ -2,7 +2,8 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- minimum-scale: o menu fechado espera à direita do ecrã; sem isto, um Android alarga a página para o dobro -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
   <script>
     (function () {
       try {
@@ -50,7 +51,7 @@
   <link rel="manifest" href="site.webmanifest" />
 
   <link rel="preload" href="assets/fonts/sora-800.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/styles.css?v=32" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=33" />
   <!-- legal-comum:livro-css v1.1.7 -->
   <style>
   .lr-botao{display:inline-flex;align-items:center;gap:.5em;min-height:44px;min-width:44px;padding:.5em 1em;border:1px solid transparent;border-radius:.5em;background:#af272f;color:#ffffff;font-family:inherit;font-size:max(14px,.95rem);font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer}
