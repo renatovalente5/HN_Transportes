@@ -141,6 +141,7 @@ p { color: var(--ink-soft); }
   position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.86);
   backdrop-filter: saturate(150%) blur(12px); -webkit-backdrop-filter: saturate(150%) blur(12px);
   border-bottom: 1px solid transparent; transition: box-shadow .25s, border-color .25s, background .25s;
+  overflow-x: clip; /* o desfoque faz do cabeçalho a medida do menu do telemóvel; fechado, à direita, dava à página o dobro da largura e, num Android, o botão do WhatsApp ficava fora do ecrã */
 }
 .header.is-stuck { box-shadow: var(--shadow-sm); border-color: var(--line); }
 .header__inner { display: flex; align-items: center; justify-content: space-between; min-height: var(--header-h); gap: 18px; transition: min-height .3s var(--ease); }
