@@ -184,6 +184,7 @@
       "footer.cookies": "Política de Cookies",
       "footer.termos": "Termos e Aviso Legal",
       "footer.cookieset": "Definições de cookies",
+      "footer.rd": "Desenvolvido por",
 
 
       "a11y.lightbox": "Visualizador de imagens",
@@ -369,6 +370,7 @@
       "footer.cookies": "Política de Cookies",
       "footer.termos": "Términos y Aviso Legal",
       "footer.cookieset": "Configuración de cookies",
+      "footer.rd": "Desarrollado por",
 
 
       "a11y.lightbox": "Visor de imágenes",
@@ -554,6 +556,7 @@
       "footer.cookies": "Cookie Policy",
       "footer.termos": "Terms & Legal Notice",
       "footer.cookieset": "Cookie settings",
+      "footer.rd": "Developed by",
 
 
       "a11y.lightbox": "Image viewer",
@@ -610,6 +613,10 @@
       var v = val(lang, el.getAttribute("data-i18n-content"));
       if (v != null) el.setAttribute("content", v);
     });
+
+    // a faixa «Desenvolvido por R-Digital», no fim do rodapé (a peça escreve-a sempre igual, sem data-i18n)
+    var rd = document.querySelector(".assinatura-rd span");
+    if (rd) rd.textContent = val(lang, "footer.rd");
 
     document.querySelectorAll(".langswitch [data-lang]").forEach(function (b) {
       var on = b.getAttribute("data-lang") === lang;
