@@ -408,6 +408,7 @@ a.ccard__val:hover { color: var(--accent-text); }
     transform: translateX(100%); transition: transform .32s var(--ease); z-index: 99; overflow-y: auto;
   }
   body.nav-open .nav { transform: none; }
+  body.nav-open .header { background: #fff; } /* opaco: senão via-se a página por trás do logótipo. O desfoque fica: é ele que prende o menu ao cabeçalho */
   .nav a { font-size: 1.15rem; padding: 14px 12px; border-bottom: 1px solid var(--line); border-radius: 0; }
   .nav a.is-active::after { display: none; }
   .nav .langswitch--menu { display: inline-flex; align-self: flex-start; margin-top: 18px; }
